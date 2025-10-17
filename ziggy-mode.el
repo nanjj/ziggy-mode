@@ -1,8 +1,8 @@
 ;;; ziggy-mode.el --- Major mode for Ziggy, a data serialization language -*- lexical-binding: t; -*-
 
 ;; Author: 2024 Robbie Lyman <rb.lymn@gmail.com>
-;;
-;; URL: https://github.com/robbielyman/ziggy-mode
+;; Maintainer: Davide Colazingari <dcolazin@gmail.com>
+;; URL: https://github.com/dcolazin/ziggy-mode
 ;; Version: 0.0.2
 ;; Package-Requires: ((emacs "29.1") (reformatter "0.6"))
 ;;
